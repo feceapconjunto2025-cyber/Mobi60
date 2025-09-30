@@ -1,0 +1,112 @@
+Quero criar um **aplicativo de mobilidade para idosos**, chamado **Mobi60**, com duas áreas principais: **usuário (passageiro)** e **motorista**. O app deve ser desenvolvido em **Flutter** (Android e iOS) e usar **APIs e serviços do Google Cloud / Google Maps Platform** para todas as funcionalidades de geolocalização, backend, autenticação e pagamentos.
+
+O foco principal deve ser **acessibilidade, simplicidade e segurança**, com design de botões grandes, fontes legíveis, contraste alto e navegação simplificada.
+
+---
+
+## Público-alvo
+
+* **Usuários (idosos/passageiros)**: pessoas idosas que precisam de transporte fácil, confiável e intuitivo.
+* **Motoristas parceiros**: condutores treinados para oferecer atendimento cuidadoso e atencioso.
+
+---
+
+## Interfaces principais (lado do usuário)
+
+1. **Tela de Cadastro/Login**
+
+   * Nome do app em destaque: *Mobi60*.
+   * Botões: **Sou Usuário** | **Sou Motorista**.
+   * Campos de cadastro (usuário): Nome, E-mail, Senha.
+   * Campos de cadastro (motorista): Nome, E-mail, Senha, CPF, CNH, Documento do Carro (foto/scan armazenado no Google Cloud Storage).
+   * Checkbox: aceitar Termos de Uso.
+   * Botão grande **Cadastrar**.
+   * Opção **Continuar com Google** (Firebase Authentication).
+2. **Tela de Destinos Salvos**
+
+   * Lista de endereços favoritos com ícones claros (casa, médico, supermercado).
+   * Botão: **Adicionar Novo Destino**.
+   * Opção de editar ou remover destinos.
+   * Endereços ficam salvos para agilizar solicitações.
+3. **Tela de Solicitação de Viagem**
+
+   * Origem: localização atual (via Google Maps).
+   * Destino: selecionar destino salvo ou digitar novo.
+   * Exibição do mapa com marcador azul confirmando local.
+   * Escolha do **tipo de veículo**:
+
+     * Carro Padrão.
+     * Carro Acessível (para cadeirantes ou mobilidade reduzida).
+   * Botão grande **Confirmar Viagem**.
+4. **Tela Principal do Usuário**
+
+   * Menu com duas opções principais:
+
+     * **Pedir uma Viagem**.
+     * **Destino Salvo**.
+   * Atalhos de **Viagens Rápidas** com ícones grandes (Casa, Médico, Supermercado).
+5. **Tela de Perfil (Usuário)**
+
+   * Exibir foto (opcional), nome e e-mail.
+   * Campos editáveis: telefone, endereço principal, contato de emergência.
+   * Botão para alterar senha.
+   * Histórico de viagens realizadas (lista simples com datas e destinos).
+   * Opção de ativar/desativar notificações.
+   * Link para **Termos de Uso e Política de Privacidade**.
+   * Botão **Sair da Conta** bem destacado.
+
+---
+
+## Funcionalidades do lado do usuário
+
+* Cadastro e login simplificado.
+* Solicitação de corrida em poucos toques.
+* Definição de destinos favoritos.
+* Acompanhamento em tempo real da corrida (Google Maps).
+* Contato rápido com motorista (mensagem ou chamada).
+* Botão de emergência (aciona contato de confiança ou serviço médico).
+* Pagamento integrado com **Google Pay**.
+* Gerenciamento de perfil pessoal com contato de emergência.
+
+---
+
+## Funcionalidades do lado do motorista
+
+* Cadastro detalhado com informações de segurança: CPF, CNH, documento do veículo (armazenados no Google Cloud Storage).
+* Login com Google ou credenciais próprias.
+* Receber solicitações de corridas próximas.
+* Aceitar ou recusar corrida.
+* Navegação otimizada via Google Maps.
+* Histórico de corridas e ganhos.
+* Perfil do motorista com dados pessoais, informações do veículo, foto e avaliação de usuários.
+
+---
+
+## Funcionalidades administrativas
+
+* Painel web para monitoramento de corridas, usuários e motoristas.
+* Relatórios básicos de uso e desempenho.
+* Validação dos documentos de motoristas antes da liberação no app.
+
+---
+
+## Tecnologias e APIs do Google
+
+* **Google Maps Platform**: Geocoding API, Directions API, Distance Matrix API, Places API.
+* **Firebase**: Authentication, Firestore (banco de dados em tempo real), Cloud Messaging (push notifications).
+* **Google Pay API**: pagamentos.
+* **Cloud Functions**: lógica de backend.
+* **Cloud Storage**: documentos e fotos de motoristas.
+
+---
+
+## Diretrizes de acessibilidade
+
+* Botões grandes e bem contrastados.
+* Fontes em tamanho ampliado.
+* Suporte a leitores de tela.
+* Fluxo de navegação em até 3 toques para solicitar uma corrida.
+
+---
+
+As **interfaces anexadas (telas de login, destinos salvos, pedir viagem, menu principal e perfil)** devem servir como guia visual para o design final do app.

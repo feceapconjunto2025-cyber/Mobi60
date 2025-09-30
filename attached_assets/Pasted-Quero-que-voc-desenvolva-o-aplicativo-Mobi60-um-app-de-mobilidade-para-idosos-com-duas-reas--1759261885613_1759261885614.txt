@@ -1,0 +1,50 @@
+Quero que você desenvolva o aplicativo **Mobi60**, um app de mobilidade para idosos, com duas áreas principais: **usuário (passageiro)** e **motorista**, em **Flutter** (Android e iOS), usando **Firebase** e **Google Maps Platform**.
+
+Além do escopo já definido, quero que você **corrija/implemente as seguintes funcionalidades e comportamentos**:
+
+### Cadastro e Login
+
+* **Usuário**: pode se cadastrar com Nome, E-mail, Senha, Foto de Perfil, Telefone (com limite de dígitos), além da opção **Continuar com Google**.
+* **Motorista**: cadastro exige Nome, E-mail, Senha, Foto de Perfil, CPF, CNH, Documento do Carro, Telefone (com limite de dígitos). **Não deve haver opção de continuar com Google para motoristas**.
+* Limitar número de caracteres em todos os campos de cadastro.
+* Sessão deve **permanecer salva** após login.
+* BUG fix: se não houver conta logada, o app deve **voltar automaticamente à tela de login**.
+
+### Funcionalidades do Usuário
+
+* **Destinos Salvos**: devem ser funcionais, armazenando endereços favoritos no Firestore e permitindo editar/excluir.
+* **Viagens Rápidas**: atalhos (Casa, Médico, Supermercado) devem funcionar, chamando diretamente o fluxo de corrida.
+* **Solicitação de Viagem**:
+
+  * Pegar localização atual automaticamente.
+  * Caso esteja incorreta, permitir inserir manualmente.
+  * Integração com **Google Maps API** para autocomplete de endereços ao digitar destino.
+* **Motorista a Caminho**:
+
+  * Exibir status da corrida com **placa do carro** e informações corretas do motorista.
+  * Deve ter funcionalidade de **botão de emergência ativo** nessa tela.
+  * Comunicação via chat/voz **não funciona** → remover ou desabilitar.
+  * Criar tela de transição após motorista chegar ao destino.
+* **Pagamentos**: integrar **Google Pay API**, calcular e exibir **custo estimado da viagem** antes da confirmação.
+
+### Funcionalidades do Motorista
+
+* **Status de disponibilidade**: o motorista só recebe chamadas de corrida se estiver **online** (status definido manualmente, não predefinido).
+* Menu do motorista deve ser funcional: acessar perfil, status da corrida, rota designada.
+* Login deve exibir corretamente as informações do motorista (nome, foto, carro, placa).
+* Deve ser possível **deslogar** da conta.
+
+### Regras Gerais
+
+* Cadastro de motoristas deve ter validação extra dos documentos antes de ativar conta.
+* Todas as interfaces devem ser acessíveis (botões grandes, contraste, fontes maiores).
+* Fluxo de navegação: máximo de 3 toques para solicitar corrida.
+
+Use:
+
+* **Firebase**: Authentication, Firestore, Cloud Messaging, Cloud Storage.
+* **Google Maps Platform**: Geocoding, Directions, Distance Matrix, Places (para autocomplete de endereços).
+* **Google Pay API**: pagamentos.
+* **Cloud Functions**: lógica de backend.
+
+O resultado deve ser um app funcional, corrigindo todos os problemas listados acima.
